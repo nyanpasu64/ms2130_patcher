@@ -56,10 +56,13 @@ void patch_firmware(uint8_t *code)
 	code[0xbe90] = 0x00;
 	code[0xbe91] = 0x06;
 
+	/* don't disable chroma interpolation */
+#if 0
 	/* patch value of call to set_extmem_mask()
 	 * so that the result is:
 	 * set_extmem_mask(0xf600, 0x80) (set bit 7) */
 	code[0xbee8] = 0x80;
+#endif
 
 	/* horizontal scaler config, patch out function call to calculation subroutine
 	 * and force disable of scaling */
