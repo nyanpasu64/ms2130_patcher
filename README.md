@@ -1,4 +1,7 @@
 # Macrosilicon/UltraSemi MS2130 firmware patcher
+
+This repo has been rewritten off a different firmware dump (fixing Windows 11 support) at <https://codeberg.org/nyanpasu64/patch-ms2130>. Alternatively <https://github.com/atmpas/ms2130_patcher> is based more closely on this code, but also fixes Windows 11 support using its own dump.
+
 ## Disables sharpening, scaling, etc.
 
 This tool patches the [firmware with 4K support](https://github.com/damnnfo/ms2130-firmware/blob/main/4k%20not%20tested/MS2130%204K2.bin) and applies the register changes also found in [hsdaoh](https://github.com/steve-m/hsdaoh).
